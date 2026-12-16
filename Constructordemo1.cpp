@@ -17,6 +17,7 @@ class marvellous
     {
         cout<<"Inside parametrised Constructor\n";
         no1=A;
+      
         no2=B;
     
     }
@@ -24,6 +25,7 @@ class marvellous
     {
         cout<<"Inside copy Constructor\n";
         no1=ref.no1;
+       
         no2=ref.no2;
     
     }
